@@ -3,8 +3,46 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Druk Journeys — Bhutan's Premier Travel Experience</title>
+<title>TWHT Tours - Bhutan Travel, Tours, Homestays and Bike Hire</title>
 <meta name="description" content="Curated luxury journeys through Bhutan. Himalayan treks, monastery retreats, and authentic cultural experiences crafted for the discerning traveler.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://twhttours.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TWHT Tours">
+<meta property="og:title" content="TWHT Tours - Bhutan Travel, Tours, Homestays and Bike Hire">
+<meta property="og:description" content="TWHT Tours curates Bhutan travel experiences with guided tours, cultural itineraries, homestays, wellness escapes, bike hire, and custom trip planning.">
+<meta property="og:url" content="https://twhttours.com/">
+<meta property="og:image" content="https://images.pexels.com/photos/35402324/pexels-photo-35402324.jpeg?_gl=1*1ynmykk*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDY1NjAkajM1JGwwJGgw">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TWHT Tours - Bhutan Travel, Tours, Homestays and Bike Hire">
+<meta name="twitter:description" content="TWHT Tours curates Bhutan travel experiences with guided tours, cultural itineraries, homestays, wellness escapes, bike hire, and custom trip planning.">
+<meta name="twitter:image" content="https://images.pexels.com/photos/35402324/pexels-photo-35402324.jpeg?_gl=1*1ynmykk*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDY1NjAkajM1JGwwJGgw">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TravelAgency",
+      "@id": "https://twhttours.com/#organization",
+      "name": "The World Happiness Tours and Travel",
+      "alternateName": "TWHT Tours",
+      "url": "https://twhttours.com/",
+      "description": "Bhutan travel company offering guided tours, homestays, bike hire, wellness travel, and custom itinerary planning.",
+      "areaServed": "Bhutan",
+      "image": "https://images.pexels.com/photos/35402324/pexels-photo-35402324.jpeg?_gl=1*1ynmykk*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDY1NjAkajM1JGwwJGgw"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://twhttours.com/#website",
+      "url": "https://twhttours.com/",
+      "name": "TWHT Tours",
+      "publisher": {
+        "@id": "https://twhttours.com/#organization"
+      }
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,200;0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
@@ -125,6 +163,7 @@
   .nav-cta:hover { background: var(--gold); color: var(--dark); }
   .hamburger { display: none; flex-direction: column; gap: 5px; cursor: none; }
   .hamburger span { width: 26px; height: 1px; background: var(--ivory); transition: all 0.3s; }
+  .lazy-bg { background-image: none; background-color: rgba(255,255,255,0.03); }
 
   /* ─── HERO ─── */
   #hero {
@@ -135,7 +174,9 @@
   }
   .hero-bg {
     position: absolute; inset: 0;
-    background: url('https://images.unsplash.com/photo-1553856622-d1b352e9a211?w=1920&q=85&auto=format&fit=crop') center/cover no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
     transform: scale(1.08);
     animation: heroZoom 20s ease-out forwards;
   }
@@ -719,14 +760,18 @@
   }
   .about-img-main {
     width: 100%; aspect-ratio: 4/5;
-    background: url('https://images.unsplash.com/photo-1578894381163-e72c17f2d45f?w=800&q=85&auto=format&fit=crop') center/cover no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
   }
   .about-img-accent {
     position: absolute;
     bottom: -40px; right: -40px;
     width: 55%;
     aspect-ratio: 4/3;
-    background: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=85&auto=format&fit=crop') center/cover no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
     border: 6px solid var(--ivory);
   }
   .about-text-wrap { padding: 20px 0 80px; }
@@ -878,7 +923,9 @@
   }
   .booking-bg {
     position: absolute; inset: 0;
-    background: url('https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?w=1920&q=85&auto=format&fit=crop') center/cover no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
   }
   .booking-overlay {
     position: absolute; inset: 0;
@@ -1071,7 +1118,7 @@
 
 <!-- NAVBAR -->
 <nav id="navbar">
-  <a href="index.html" class="nav-logo">Druk <span>Journeys</span></a>
+  <a href="index.html" class="nav-logo">TWHT <span>Tours</span></a>
   <ul class="nav-links">
     <li><a href="#experiences">Experiences</a></li>
     <li><a href="#destinations">Destinations</a></li>
@@ -1087,7 +1134,7 @@
 
 <!-- HERO -->
 <section id="hero">
-  <div class="hero-bg"></div>
+  <div class="hero-bg lazy-bg" data-bg="https://images.pexels.com/photos/35402324/pexels-photo-35402324.jpeg?_gl=1*1ynmykk*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDY1NjAkajM1JGwwJGgw"></div>
   <div class="hero-overlay"></div>
   <div class="hero-content">
     <span class="hero-eyebrow">The Land of the Thunder Dragon</span>
@@ -1191,7 +1238,7 @@
     </div>
     <div class="exp-grid reveal">
       <div class="exp-card">
-        <div class="exp-img" style="background-image:url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=900&q=80&auto=format&fit=crop')"></div>
+        <div class="exp-img lazy-bg" data-bg="https://images.pexels.com/photos/12307621/pexels-photo-12307621.jpeg?_gl=1*g5f3w5*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDcwNTkkajU5JGwwJGgw"></div>
         <div class="exp-overlay"></div>
         <div class="exp-content">
           <span class="exp-tag">Adventure</span>
@@ -1201,7 +1248,7 @@
         </div>
       </div>
       <div class="exp-card">
-        <div class="exp-img" style="background-image:url('https://images.unsplash.com/photo-1548013146-72479768bada?w=700&q=80&auto=format&fit=crop')"></div>
+        <div class="exp-img lazy-bg" data-bg="https://images.pexels.com/photos/34165918/pexels-photo-34165918.jpeg?_gl=1*1gbt3s2*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDY3NjIkajQ3JGwwJGgw"></div>
         <div class="exp-overlay"></div>
         <div class="exp-content">
           <span class="exp-tag">Culture</span>
@@ -1211,7 +1258,7 @@
         </div>
       </div>
       <div class="exp-card">
-        <div class="exp-img" style="background-image:url('https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=700&q=80&auto=format&fit=crop')"></div>
+        <div class="exp-img lazy-bg" data-bg="https://images.pexels.com/photos/35504533/pexels-photo-35504533.jpeg?_gl=1*vkj3n4*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDY4NTIkajU5JGwwJGgw"></div>
         <div class="exp-overlay"></div>
         <div class="exp-content">
           <span class="exp-tag">Spiritual</span>
@@ -1221,7 +1268,7 @@
         </div>
       </div>
       <div class="exp-card">
-        <div class="exp-img" style="background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=700&q=80&auto=format&fit=crop')"></div>
+        <div class="exp-img lazy-bg" data-bg="https://images.pexels.com/photos/4122349/pexels-photo-4122349.jpeg?_gl=1*1q1ermf*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDY4OTQkajE3JGwwJGgw"></div>
         <div class="exp-overlay"></div>
         <div class="exp-content">
           <span class="exp-tag">Stay</span>
@@ -1231,7 +1278,7 @@
         </div>
       </div>
       <div class="exp-card">
-        <div class="exp-img" style="background-image:url('https://images.unsplash.com/photo-1540202404-a2f29016b523?w=700&q=80&auto=format&fit=crop')"></div>
+        <div class="exp-img lazy-bg" data-bg="https://images.pexels.com/photos/2424056/pexels-photo-2424056.jpeg?_gl=1*troefg*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDY5ODEkajYwJGwwJGgw"></div>
         <div class="exp-overlay"></div>
         <div class="exp-content">
           <span class="exp-tag">Wellbeing</span>
@@ -1241,7 +1288,7 @@
         </div>
       </div>
       <div class="exp-card">
-        <div class="exp-img" style="background-image:url('https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=700&q=80&auto=format&fit=crop')"></div>
+        <div class="exp-img lazy-bg" data-bg="https://images.pexels.com/photos/2629412/pexels-photo-2629412.jpeg?_gl=1*1do5oyp*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDcxMTckajEkbDAkaDA."></div>
         <div class="exp-overlay"></div>
         <div class="exp-content">
           <span class="exp-tag">Mobility</span>
@@ -1313,7 +1360,7 @@
     </div>
     <div class="dest-grid reveal">
       <div class="dest-card large">
-        <div class="dest-bg" style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900&q=80&auto=format&fit=crop')"></div>
+        <div class="dest-bg lazy-bg" data-bg="https://images.pexels.com/photos/7967949/pexels-photo-7967949.jpeg?_gl=1*1m84n0k*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDcxOTMkajU5JGwwJGgw"></div>
         <div class="dest-overlay"></div>
         <div class="dest-content">
           <span class="dest-region">Western Bhutan</span>
@@ -1322,7 +1369,7 @@
         </div>
       </div>
       <div class="dest-card">
-        <div class="dest-bg" style="background-image:url('https://images.unsplash.com/photo-1509048191080-d2984bad6ae5?w=700&q=80&auto=format&fit=crop')"></div>
+        <div class="dest-bg lazy-bg" data-bg="https://images.pexels.com/photos/34738160/pexels-photo-34738160.jpeg?_gl=1*953olv*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDcyMjckajI1JGwwJGgw"></div>
         <div class="dest-overlay"></div>
         <div class="dest-content">
           <span class="dest-region">Central Bhutan</span>
@@ -1331,7 +1378,7 @@
         </div>
       </div>
       <div class="dest-card">
-        <div class="dest-bg" style="background-image:url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=700&q=80&auto=format&fit=crop')"></div>
+        <div class="dest-bg lazy-bg" data-bg="https://images.pexels.com/photos/28641110/pexels-photo-28641110.jpeg?_gl=1*155g12l*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDczMDckajQ1JGwwJGgw"></div>
         <div class="dest-overlay"></div>
         <div class="dest-content">
           <span class="dest-region">Western Bhutan</span>
@@ -1340,7 +1387,7 @@
         </div>
       </div>
       <div class="dest-card wide">
-        <div class="dest-bg" style="background-image:url('https://images.unsplash.com/photo-1504214208698-ea1916a2195a?w=1000&q=80&auto=format&fit=crop')"></div>
+        <div class="dest-bg lazy-bg" data-bg="https://images.pexels.com/photos/35279805/pexels-photo-35279805.jpeg?_gl=1*jb5xdo*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDc2MDQkajQ2JGwwJGgw"></div>
         <div class="dest-overlay"></div>
         <div class="dest-content">
           <span class="dest-region">Central Bhutan</span>
@@ -1361,7 +1408,7 @@
     </div>
     <div class="pkg-grid">
       <div class="pkg-card reveal">
-        <div class="pkg-img"><div style="background-image:url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=700&q=80&auto=format&fit=crop')"></div></div>
+        <div class="pkg-img"><div class="lazy-bg" data-bg="https://images.pexels.com/photos/12712243/pexels-photo-12712243.jpeg?_gl=1*1b353nk*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgwODIkajMkbDAkaDA."></div></div>
         <div class="pkg-meta">
           <span class="pkg-duration">8 Days</span>
           <span class="pkg-dot"></span>
@@ -1372,14 +1419,14 @@
         <div class="pkg-footer">
           <div>
             <span class="pkg-price-label">From</span>
-            <span class="pkg-price">$2,800 <small>/ person</small></span>
+            <span class="pkg-price">Nu 2,800 <small>/ person</small></span>
           </div>
           <a href="tour-details.html?pkg=dragon" class="btn-pkg">View Details</a>
         </div>
       </div>
       <div class="pkg-card featured reveal reveal-delay-1">
         <div class="pkg-badge">Most Popular</div>
-        <div class="pkg-img"><div style="background-image:url('https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=700&q=80&auto=format&fit=crop')"></div></div>
+        <div class="pkg-img"><div class="lazy-bg" data-bg="https://images.pexels.com/photos/34941079/pexels-photo-34941079.jpeg?_gl=1*14gl7og*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw"></div></div>
         <div class="pkg-meta">
           <span class="pkg-duration">12 Days</span>
           <span class="pkg-dot"></span>
@@ -1390,13 +1437,13 @@
         <div class="pkg-footer">
           <div>
             <span class="pkg-price-label">From</span>
-            <span class="pkg-price">$4,200 <small>/ person</small></span>
+            <span class="pkg-price">Nu 4,200 <small>/ person</small></span>
           </div>
           <a href="tour-details.html?pkg=kingdom" class="btn-pkg">View Details</a>
         </div>
       </div>
       <div class="pkg-card reveal reveal-delay-2">
-        <div class="pkg-img"><div style="background-image:url('https://images.unsplash.com/photo-1540202404-a2f29016b523?w=700&q=80&auto=format&fit=crop')"></div></div>
+        <div class="pkg-img"><div class="lazy-bg" data-bg="https://images.pexels.com/photos/9982525/pexels-photo-9982525.jpeg?_gl=1*16fpzpl*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw"></div></div>
         <div class="pkg-meta">
           <span class="pkg-duration">5 Days</span>
           <span class="pkg-dot"></span>
@@ -1407,7 +1454,7 @@
         <div class="pkg-footer">
           <div>
             <span class="pkg-price-label">From</span>
-            <span class="pkg-price">$1,600 <small>/ person</small></span>
+            <span class="pkg-price">Nu 1,600 <small>/ person</small></span>
           </div>
           <a href="tour-details.html?pkg=tigers" class="btn-pkg">View Details</a>
         </div>
@@ -1421,14 +1468,14 @@
   <div class="section-inner">
     <div class="about-grid">
       <div class="about-img-wrap reveal">
-        <div class="about-img-main"></div>
-        <div class="about-img-accent"></div>
+        <div class="about-img-main lazy-bg" data-bg="https://images.pexels.com/photos/34303497/pexels-photo-34303497.jpeg?_gl=1*1gme91u*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDg0MTMkajU0JGwwJGgw"></div>
+        <div class="about-img-accent lazy-bg" data-bg="https://images.pexels.com/photos/30980506/pexels-photo-30980506.jpeg?_gl=1*csgs3o*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw=crop"></div>
       </div>
       <div class="about-text-wrap">
         <span class="eyebrow reveal">Our Story</span>
         <h2 class="section-title reveal reveal-delay-1">We Don't Plan<br><em>Trips. We Create</em><br>Experiences.</h2>
         <p class="about-lead reveal reveal-delay-2">"Rooted in culture. Guided by authenticity. Driven by wonder."</p>
-        <p class="about-body reveal reveal-delay-2">Founded by Bhutanese locals who grew up on these mountain trails, Druk Journeys was built on a single conviction: the best travel stories are the ones lived, not photographed.<br><br>Every journey we design is a collaboration between your curiosity and our intimate knowledge of Bhutan's landscapes, people, and hidden places — crafted so that when you leave, you carry more than memories.</p>
+        <p class="about-body reveal reveal-delay-2">Founded by Bhutanese locals who grew up on these mountain trails, TWHT Tours was built on a single conviction: the best travel stories are the ones lived, not photographed.<br><br>Every journey we design is a collaboration between your curiosity and our intimate knowledge of Bhutan's landscapes, people, and hidden places — crafted so that when you leave, you carry more than memories.</p>
         <div class="about-stats reveal reveal-delay-3">
           <div>
             <span class="about-stat-num">500+</span>
@@ -1461,9 +1508,9 @@
         <div class="testi-card">
           <div class="testi-inner">
             <div class="testi-quote">"</div>
-            <p class="testi-text">Bhutan was already on my bucket list for years. Druk Journeys didn't just tick a box — they changed the way I think about travel entirely. Every detail was considered.</p>
+            <p class="testi-text">Bhutan was already on my bucket list for years. TWHT Tours didn't just tick a box — they changed the way I think about travel entirely. Every detail was considered.</p>
             <div class="testi-author">
-              <div class="testi-avatar" style="background-image:url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80&auto=format&fit=crop')"></div>
+              <div class="testi-avatar lazy-bg" data-bg="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80&auto=format&fit=crop"></div>
               <div>
                 <span class="testi-name">Sarah Mitchell</span>
                 <span class="testi-origin">London, UK</span>
@@ -1477,7 +1524,7 @@
             <div class="testi-quote">"</div>
             <p class="testi-text">The 12-day Kingdom in Full tour was extraordinary. Our guide Tenzin had this beautiful way of sharing stories — personal, historic, spiritual. I learned more in 12 days than from 12 books.</p>
             <div class="testi-author">
-              <div class="testi-avatar" style="background-image:url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80&auto=format&fit=crop')"></div>
+              <div class="testi-avatar lazy-bg" data-bg="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80&auto=format&fit=crop"></div>
               <div>
                 <span class="testi-name">James Okafor</span>
                 <span class="testi-origin">Toronto, Canada</span>
@@ -1491,7 +1538,7 @@
             <div class="testi-quote">"</div>
             <p class="testi-text">We had specific requirements as a couple and they designed a completely bespoke itinerary within days. The monastery retreat near Bumthang was transcendent — unlike anything I've ever experienced.</p>
             <div class="testi-author">
-              <div class="testi-avatar" style="background-image:url('https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80&auto=format&fit=crop')"></div>
+              <div class="testi-avatar lazy-bg" data-bg="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80&auto=format&fit=crop"></div>
               <div>
                 <span class="testi-name">Mei-Lin Zhang</span>
                 <span class="testi-origin">Singapore</span>
@@ -1505,7 +1552,7 @@
             <div class="testi-quote">"</div>
             <p class="testi-text">Flawless from first email to farewell. They handled every visa, permit, and transfer while we simply experienced. That's the luxury — freedom from logistics, full immersion in beauty.</p>
             <div class="testi-author">
-              <div class="testi-avatar" style="background-image:url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80&auto=format&fit=crop')"></div>
+              <div class="testi-avatar lazy-bg" data-bg="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80&auto=format&fit=crop"></div>
               <div>
                 <span class="testi-name">Ravi Sharma</span>
                 <span class="testi-origin">Mumbai, India</span>
@@ -1535,7 +1582,7 @@
 
 <!-- BOOKING CTA -->
 <section id="booking">
-  <div class="booking-bg"></div>
+  <div class="booking-bg lazy-bg" data-bg="https://images.pexels.com/photos/13003665/pexels-photo-13003665.jpeg?_gl=1*1gi0m7y*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDg0MTMkajU0JGwwJGgw"></div>
   <div class="booking-overlay"></div>
   <div class="booking-content">
     <span class="booking-eyebrow reveal">Your Journey Begins Here</span>
@@ -1553,7 +1600,7 @@
   <div class="section-inner">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="#" class="footer-logo">Druk <span>Journeys</span></a>
+        <a href="#" class="footer-logo">TWHT <span>Tours</span></a>
         <p class="footer-tagline">Bhutan's most trusted curated travel company. Creating meaningful journeys since 2012.</p>
         <div class="footer-socials">
           <a href="#" class="social-link" aria-label="Instagram">
@@ -1612,7 +1659,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2025 Druk Journeys. All rights reserved.</span>
+      <span class="footer-copy">© 2025 TWHT Tours. All rights reserved.</span>
       <div class="footer-legal">
         <a href="#">Privacy Policy</a>
         <a href="#">Terms of Service</a>
@@ -1623,6 +1670,28 @@
 </footer>
 
 <script>
+  function initLazyBackgrounds(root = document) {
+    const lazyNodes = Array.from(root.querySelectorAll('.lazy-bg[data-bg]')).filter((el) => !el.dataset.bgLoaded);
+    const loadBg = (el) => {
+      el.style.backgroundImage = `url('${el.dataset.bg}')`;
+      el.dataset.bgLoaded = 'true';
+    };
+    if (!('IntersectionObserver' in window)) {
+      lazyNodes.forEach(loadBg);
+      return;
+    }
+    const io = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        loadBg(entry.target);
+        observer.unobserve(entry.target);
+      });
+    }, { rootMargin: '250px 0px' });
+    lazyNodes.forEach((el) => io.observe(el));
+  }
+
+  initLazyBackgrounds();
+
   // Custom cursor
   const cursor = document.getElementById('cursor');
   const cursorRing = document.getElementById('cursorRing');

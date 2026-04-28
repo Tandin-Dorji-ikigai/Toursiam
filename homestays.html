@@ -3,8 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Homestays - Druk Journeys</title>
-    <meta name="description" content="Discover curated homestays in Bhutan with Druk Journeys. Village homes, family-hosted meals, and authentic overnight stays integrated into your route.">
+    <title>Bhutan Homestays - TWHT Tours</title>
+    <meta name="description" content="Discover curated homestays in Bhutan with TWHT Tours. Village homes, family-hosted meals, and authentic overnight stays integrated into your route.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://twhttours.com/homestays.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="TWHT Tours">
+    <meta property="og:title" content="Bhutan Homestays - TWHT Tours">
+    <meta property="og:description" content="Discover Bhutan homestays with TWHT Tours, including family-hosted stays, village meals, cultural immersion, and route-based overnight planning.">
+    <meta property="og:url" content="https://twhttours.com/homestays.html">
+    <meta property="og:image" content="https://images.pexels.com/photos/4122349/pexels-photo-4122349.jpeg?_gl=1*1q1ermf*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDY4OTQkajE3JGwwJGgw">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bhutan Homestays - TWHT Tours">
+    <meta name="twitter:description" content="Discover Bhutan homestays with TWHT Tours, including family-hosted stays, village meals, cultural immersion, and route-based overnight planning.">
+    <meta name="twitter:image" content="https://images.pexels.com/photos/4122349/pexels-photo-4122349.jpeg?_gl=1*1q1ermf*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDY4OTQkajE3JGwwJGgw">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Bhutan Homestays",
+      "provider": {
+        "@type": "TravelAgency",
+        "name": "TWHT Tours",
+        "url": "https://twhttours.com/"
+      },
+      "url": "https://twhttours.com/homestays.html",
+      "description": "Family-hosted homestay planning and route-based village stays in Bhutan."
+    }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,200;0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
@@ -128,10 +154,13 @@
         .hero-bg {
             position: absolute;
             inset: 0;
-            background: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1920&q=85&auto=format&fit=crop') center/cover no-repeat;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
             transform: scale(1.06);
             animation: zoom 18s ease-out forwards;
         }
+        .lazy-bg { background-image: none; background-color: rgba(255,255,255,.03); }
 
         @keyframes zoom { to { transform: scale(1); } }
 
@@ -488,7 +517,7 @@
     <div class="cursor-ring" id="curR"></div>
 
     <nav>
-        <a href="index.html" class="nav-logo">Druk <span>Journeys</span></a>
+        <a href="index.html" class="nav-logo">TWHT <span>Tours</span></a>
         <a href="index.html#experiences" class="nav-back">
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                 <path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.3" />
@@ -500,7 +529,7 @@
 
 
     <section class="hero">
-        <div class="hero-bg"></div>
+        <div class="hero-bg lazy-bg" data-bg="https://images.pexels.com/photos/4122349/pexels-photo-4122349.jpeg?_gl=1*1q1ermf*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDY4OTQkajE3JGwwJGgw"></div>
         <div class="hero-overlay"></div>
         <div class="hero-content">
             <span class="eyebrow">Hosted By Local Families</span>
@@ -544,7 +573,7 @@
             <div class="decision-facts">
                 <div class="fact-card">
                     <span>Typical Budget</span>
-                    <strong>$45-$120/night</strong>
+                    <strong>Nu 45-Nu 120/night</strong>
                     <p>Price depends on region, meal inclusion, and whether the stay stands alone or sits inside a guided route.</p>
                 </div>
                 <div class="fact-card">
@@ -659,6 +688,28 @@
     </section>
 
     <script>
+        function initLazyBackgrounds(root = document) {
+            const lazyNodes = Array.from(root.querySelectorAll('.lazy-bg[data-bg]')).filter((el) => !el.dataset.bgLoaded);
+            const loadBg = (el) => {
+                el.style.backgroundImage = `url('${el.dataset.bg}')`;
+                el.dataset.bgLoaded = 'true';
+            };
+            if (!('IntersectionObserver' in window)) {
+                lazyNodes.forEach(loadBg);
+                return;
+            }
+            const io = new IntersectionObserver((entries, observer) => {
+                entries.forEach((entry) => {
+                    if (!entry.isIntersecting) return;
+                    loadBg(entry.target);
+                    observer.unobserve(entry.target);
+                });
+            }, { rootMargin: '250px 0px' });
+            lazyNodes.forEach((el) => io.observe(el));
+        }
+
+        initLazyBackgrounds();
+
         const cur = document.getElementById('cur');
         const curR = document.getElementById('curR');
 

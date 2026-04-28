@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://twhttours.com/</loc>
+  </url>
+  <url>
+    <loc>https://twhttours.com/tour-packages.html</loc>
+  </url>
+  <url>
+    <loc>https://twhttours.com/tour-details.html?pkg=dragon</loc>
+  </url>
+  <url>
+    <loc>https://twhttours.com/tour-details.html?pkg=kingdom</loc>
+  </url>
+  <url>
+    <loc>https://twhttours.com/tour-details.html?pkg=tigers</loc>
+  </url>
+  <url>
+    <loc>https://twhttours.com/homestays.html</loc>
+  </url>
+  <url>
+    <loc>https://twhttours.com/bike-hiring.html</loc>
+  </url>
+  <url>
+    <loc>https://twhttours.com/booking.html</loc>
+  </url>
+</urlset>

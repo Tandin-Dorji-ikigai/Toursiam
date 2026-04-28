@@ -3,8 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tour Details — Druk Journeys</title>
-    <meta name="description" content="Detailed itinerary for our curated Bhutan tour packages. Explore the Thunder Dragon Kingdom with expert guides and authentic experiences.">
+    <title>Bhutan Tour Details - TWHT Tours</title>
+    <meta name="description" content="Detailed itinerary for our curated Bhutan tour packages. Explore the Thunder Dragon Kingdom with expert guides and authentic experiences." id="metaDescription">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://twhttours.com/tour-details.html" id="canonicalLink">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="TWHT Tours">
+    <meta property="og:title" content="Bhutan Tour Details - TWHT Tours" id="ogTitle">
+    <meta property="og:description" content="Detailed itinerary for our curated Bhutan tour packages. Explore the Thunder Dragon Kingdom with expert guides and authentic experiences." id="ogDescription">
+    <meta property="og:url" content="https://twhttours.com/tour-details.html" id="ogUrl">
+    <meta property="og:image" content="https://images.pexels.com/photos/12712243/pexels-photo-12712243.jpeg?_gl=1*1b353nk*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgwODIkajMkbDAkaDA." id="ogImage">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bhutan Tour Details - TWHT Tours" id="twitterTitle">
+    <meta name="twitter:description" content="Detailed itinerary for our curated Bhutan tour packages. Explore the Thunder Dragon Kingdom with expert guides and authentic experiences." id="twitterDescription">
+    <meta name="twitter:image" content="https://images.pexels.com/photos/12712243/pexels-photo-12712243.jpeg?_gl=1*1b353nk*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgwODIkajMkbDAkaDA." id="twitterImage">
+    <script type="application/ld+json" id="tourStructuredData">
+    {
+      "@context": "https://schema.org",
+      "@type": "TouristTrip",
+      "name": "Bhutan Tour Details",
+      "description": "Detailed Bhutan tour itinerary, inclusions, route map, pricing, and trip highlights from TWHT Tours.",
+      "url": "https://twhttours.com/tour-details.html",
+      "provider": {
+        "@type": "TravelAgency",
+        "name": "TWHT Tours",
+        "url": "https://twhttours.com/"
+      }
+    }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,200;0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
@@ -128,6 +154,7 @@
         }
 
         .nav-cta:hover { background: var(--gold-light); }
+        .lazy-bg { background-image: none; background-color: rgba(255,255,255,.03); }
 
 
         /* ─── HERO ─── */
@@ -1042,7 +1069,7 @@
 
     <!-- NAV -->
     <nav>
-        <a href="index.html" class="nav-logo">Druk <span>Journeys</span></a>
+        <a href="index.html" class="nav-logo">TWHT <span>Tours</span></a>
         <a href="tour-packages.html" class="nav-back">
             <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
                 <path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.3" />
@@ -1054,28 +1081,41 @@
 
 
     <!-- Sticky bar -->
-    <div class="sticky-bar" id="stickyBar">
-        <span class="sb-name" id="sbName"></span>
-        <div class="sb-right">
-            <span class="sb-tag" id="sbTag"></span>
-            <span class="sb-price" id="sbPrice"></span>
-            <a href="booking.html" class="nav-cta" style="font-size:10px;padding:8px 18px">Book Now</a>
-        </div>
-    </div>
+
 
     <!-- ════════════ DETAIL CONTENT ════════════ -->
     <div id="detailContent"></div>
 
     <script>
+        function initLazyBackgrounds(root = document) {
+            const lazyNodes = Array.from(root.querySelectorAll('.lazy-bg[data-bg]')).filter((el) => !el.dataset.bgLoaded);
+            const loadBg = (el) => {
+                el.style.backgroundImage = `url('${el.dataset.bg}')`;
+                el.dataset.bgLoaded = 'true';
+            };
+            if (!('IntersectionObserver' in window)) {
+                lazyNodes.forEach(loadBg);
+                return;
+            }
+            const io = new IntersectionObserver((entries, observer) => {
+                entries.forEach((entry) => {
+                    if (!entry.isIntersecting) return;
+                    loadBg(entry.target);
+                    observer.unobserve(entry.target);
+                });
+            }, { rootMargin: '250px 0px' });
+            lazyNodes.forEach((el) => io.observe(el));
+        }
+
         // Package data
         const packages = {
             dragon: {
                 name: "The Dragon Trail",
                 category: "Adventure · Trek",
                 duration: "8 Days · 7 Nights",
-                price: "$2,800",
+                price: "Nu 2,800",
                 pricePer: "per person",
-                image: "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1920&q=85&auto=format&fit=crop",
+                image: "https://images.pexels.com/photos/12712243/pexels-photo-12712243.jpeg?_gl=1*1b353nk*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgwODIkajMkbDAkaDA.",
                 meta: [
                     { icon: "clock", label: "Duration", val: "8 Days / 7 Nights" },
                     { icon: "mountain", label: "Difficulty", val: "Moderate" },
@@ -1100,7 +1140,7 @@
                     { day: 8, title: "Departure", desc: "Morning flight to Paro. Last-minute shopping before departure. Bid farewell to the Thunder Dragon Kingdom.", tags: ["Departure", "Shopping"] }
                 ],
                 includes: ["All accommodation (3-4 star)", "All meals (B/L/D)", "Private vehicle with driver", "Certified English-speaking guide", "All entrance fees", "Domestic flights", "Airport transfers"],
-                excludes: ["International flights", "Travel insurance", "Visa fees ($40)", "Personal expenses", "Alcoholic beverages", "Tips for guide/driver"],
+                excludes: ["International flights", "Travel insurance", "Visa fees (Nu 40)", "Personal expenses", "Alcoholic beverages", "Tips for guide/driver"],
                 route: [
                     { day: "Day 1-2", name: "Paro", detail: "Arrival & Tiger's Nest" },
                     { day: "Day 3", name: "Thimphu", detail: "Capital city exploration" },
@@ -1109,9 +1149,9 @@
                     { day: "Day 8", name: "Paro", detail: "Departure" }
                 ],
                 gallery: [
-                    "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&q=80",
-                    "https://images.unsplash.com/photo-1553856622-d1b352e9a211?w=800&q=80",
-                    "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800&q=80",
+                    "https://images.pexels.com/photos/31443434/pexels-photo-31443434.jpeg?_gl=1*zbgdml*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDg0MTMkajU0JGwwJGgw",
+                    "https://images.pexels.com/photos/35340603/pexels-photo-35340603.jpeg?_gl=1*1xj76ep*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
+                    "https://images.pexels.com/photos/15319433/pexels-photo-15319433.jpeg?_gl=1*lbzz9s*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
                     "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=800&q=80"
                 ],
                 guide: {
@@ -1131,9 +1171,9 @@
                 name: "Kingdom in Full",
                 category: "Cultural · Luxury",
                 duration: "12 Days · 11 Nights",
-                price: "$4,200",
+                price: "Nu 4,200",
                 pricePer: "per person",
-                image: "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=1920&q=85&auto=format&fit=crop",
+                image: "https://images.pexels.com/photos/34941079/pexels-photo-34941079.jpeg?_gl=1*14gl7og*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw",
                 meta: [
                     { icon: "clock", label: "Duration", val: "12 Days / 11 Nights" },
                     { icon: "star", label: "Style", val: "Luxury Cultural" },
@@ -1162,7 +1202,7 @@
                     { day: 12, title: "Departure", desc: "Morning flight to Paro. Last-minute shopping. Departure with cherished memories.", tags: ["Departure"] }
                 ],
                 includes: ["Luxury accommodation (4-5 star)", "All meals (B/L/D)", "Private vehicle with driver", "Expert cultural guide", "All entrance fees", "Domestic flights", "Airport transfers", "Cooking class", "Monastery stay"],
-                excludes: ["International flights", "Travel insurance", "Visa fees ($40)", "Personal expenses", "Alcoholic beverages", "Tips"],
+                excludes: ["International flights", "Travel insurance", "Visa fees (Nu 40)", "Personal expenses", "Alcoholic beverages", "Tips"],
                 route: [
                     { day: "Day 1-4", name: "Paro & Thimphu", detail: "Capital & cultural hub" },
                     { day: "Day 5-7", name: "Punakha & Phobjikha", detail: "Valley explorations" },
@@ -1171,9 +1211,9 @@
                     { day: "Day 12", name: "Paro", detail: "Departure" }
                 ],
                 gallery: [
-                    "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800&q=80",
-                    "https://images.unsplash.com/photo-1553856622-d1b352e9a211?w=800&q=80",
-                    "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&q=80",
+                    "https://images.pexels.com/photos/31443434/pexels-photo-31443434.jpeg?_gl=1*zbgdml*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDg0MTMkajU0JGwwJGgw",
+                    "https://images.pexels.com/photos/35340603/pexels-photo-35340603.jpeg?_gl=1*1xj76ep*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
+                    "https://images.pexels.com/photos/15319433/pexels-photo-15319433.jpeg?_gl=1*lbzz9s*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
                     "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=800&q=80"
                 ],
                 guide: {
@@ -1193,9 +1233,9 @@
                 name: "Tiger's Nest Retreat",
                 category: "Wellness · Short Break",
                 duration: "5 Days · 4 Nights",
-                price: "$1,600",
+                price: "Nu 1,600",
                 pricePer: "per person",
-                image: "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=1920&q=85&auto=format&fit=crop",
+                image: "https://images.pexels.com/photos/9982525/pexels-photo-9982525.jpeg?_gl=1*16fpzpl*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw",
                 meta: [
                     { icon: "clock", label: "Duration", val: "5 Days / 4 Nights" },
                     { icon: "heart", label: "Focus", val: "Wellness & Healing" },
@@ -1217,7 +1257,7 @@
                     { day: 5, title: "Departure", desc: "Morning meditation session. Light breakfast. Departure with tools to continue your wellness journey at home.", tags: ["Departure", "Practice"] }
                 ],
                 includes: ["Boutique accommodation", "All meals (B/L/D)", "Private wellness guide", "All treatments & sessions", "Airport transfers", "Hot stone bath", "Herbal consultations"],
-                excludes: ["International flights", "Travel insurance", "Visa fees ($40)", "Personal expenses", "Alcoholic beverages", "Tips"],
+                excludes: ["International flights", "Travel insurance", "Visa fees (Nu 40)", "Personal expenses", "Alcoholic beverages", "Tips"],
                 route: [
                     { day: "Day 1", name: "Paro Arrival", detail: "Settling in" },
                     { day: "Day 2", name: "Taktsang", detail: "Monastery meditation" },
@@ -1225,11 +1265,11 @@
                     { day: "Day 4", name: "Valley", detail: "Healing exploration" },
                     { day: "Day 5", name: "Departure", detail: "Morning practice" }
                 ],
-                gallery: [
-                    "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=800&q=80",
-                    "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800&q=80",
-                    "https://images.unsplash.com/photo-1553856622-d1b352e9a211?w=800&q=80",
-                    "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&q=80"
+                 gallery: [
+                    "https://images.pexels.com/photos/31443434/pexels-photo-31443434.jpeg?_gl=1*zbgdml*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDg0MTMkajU0JGwwJGgw",
+                    "https://images.pexels.com/photos/35340603/pexels-photo-35340603.jpeg?_gl=1*1xj76ep*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
+                    "https://images.pexels.com/photos/15319433/pexels-photo-15319433.jpeg?_gl=1*lbzz9s*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
+                    "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=800&q=80"
                 ],
                 guide: {
                     name: "Dr. Karma",
@@ -1248,9 +1288,9 @@
 
         // Other packages for navigation
         const otherPackages = [
-            { id: "dragon", name: "The Dragon Trail", cat: "Adventure", dur: "8 Days", price: "$2,800", img: "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=400&q=80" },
-            { id: "kingdom", name: "Kingdom in Full", cat: "Cultural", dur: "12 Days", price: "$4,200", img: "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=400&q=80" },
-            { id: "tigers", name: "Tiger's Nest Retreat", cat: "Wellness", dur: "5 Days", price: "$1,600", img: "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=400&q=80" }
+            { id: "dragon", name: "The Dragon Trail", cat: "Adventure", dur: "8 Days", price: "Nu 2,800", img: "https://images.pexels.com/photos/12712243/pexels-photo-12712243.jpeg?_gl=1*1b353nk*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgwODIkajMkbDAkaDA." },
+            { id: "kingdom", name: "Kingdom in Full", cat: "Cultural", dur: "12 Days", price: "Nu 4,200", img: "https://images.pexels.com/photos/34941079/pexels-photo-34941079.jpeg?_gl=1*14gl7og*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw" },
+            { id: "tigers", name: "Tiger's Nest Retreat", cat: "Wellness", dur: "5 Days", price: "Nu 1,600", img: "https://images.pexels.com/photos/9982525/pexels-photo-9982525.jpeg?_gl=1*16fpzpl*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw" }
         ];
 
         // Get package from URL
@@ -1264,10 +1304,40 @@
             const pkg = packages[pkgId];
             if (!pkg) return;
 
-            // Update sticky bar
-            document.getElementById('sbName').textContent = pkg.name;
-            document.getElementById('sbTag').textContent = pkg.category;
-            document.getElementById('sbPrice').innerHTML = pkg.price + ' <small>/ person</small>';
+            const pageUrl = `https://twhttours.com/tour-details.html?pkg=${pkgId}`;
+            const pageTitle = `${pkg.name} - Bhutan Tour Details | TWHT Tours`;
+            const pageDescription = `${pkg.description.slice(0, 155)}${pkg.description.length > 155 ? '...' : ''}`;
+
+            document.title = pageTitle;
+            document.getElementById('metaDescription').setAttribute('content', pageDescription);
+            document.getElementById('canonicalLink').setAttribute('href', pageUrl);
+            document.getElementById('ogTitle').setAttribute('content', pageTitle);
+            document.getElementById('ogDescription').setAttribute('content', pageDescription);
+            document.getElementById('ogUrl').setAttribute('content', pageUrl);
+            document.getElementById('ogImage').setAttribute('content', pkg.image);
+            document.getElementById('twitterTitle').setAttribute('content', pageTitle);
+            document.getElementById('twitterDescription').setAttribute('content', pageDescription);
+            document.getElementById('twitterImage').setAttribute('content', pkg.image);
+            document.getElementById('tourStructuredData').textContent = JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "TouristTrip",
+                "name": pkg.name,
+                "description": pkg.description,
+                "url": pageUrl,
+                "image": pkg.image,
+                "itinerary": pkg.route.map((stop) => `${stop.day}: ${stop.name} - ${stop.detail}`),
+                "provider": {
+                    "@type": "TravelAgency",
+                    "name": "TWHT Tours",
+                    "url": "https://twhttours.com/"
+                },
+                "offers": {
+                    "@type": "Offer",
+                    "priceCurrency": "BTN",
+                    "price": pkg.price.replace(/[^\d.,]/g, '').replace(',', ''),
+                    "url": pageUrl
+                }
+            });
 
             // Filter other packages
             const others = otherPackages.filter(p => p.id !== pkgId);
@@ -1359,7 +1429,7 @@
             // Build gallery
             const galleryHtml = pkg.gallery.map((img, i) => `
                 <div class="gallery-img">
-                    <div style="background-image:url('${img}')"></div>
+                    <div class="lazy-bg" data-bg="${img}"></div>
                 </div>
             `).join('');
 
@@ -1380,7 +1450,7 @@
             const othersHtml = others.map(o => `
                 <a href="tour-details.html?pkg=${o.id}" class="op-card rev">
                     <div class="op-img">
-                        <div style="background-image:url('${o.img}')"></div>
+                        <div class="lazy-bg" data-bg="${o.img}"></div>
                     </div>
                     <div class="op-body">
                         <span class="op-cat">${o.cat}</span>
@@ -1400,7 +1470,7 @@
             // Main content
             const content = `
                 <div class="detail-hero">
-                    <div class="detail-hero-bg" style="background-image:url('${pkg.image}')"></div>
+                    <div class="detail-hero-bg lazy-bg" data-bg="${pkg.image}"></div>
                     <div class="detail-hero-overlay"></div>
                     <div class="detail-hero-content">
                         <div class="detail-breadcrumb">
@@ -1413,6 +1483,15 @@
                         <div class="detail-hero-meta">
                             ${metaHtml}
                         </div>
+                    </div>
+                </div>
+
+                <div class="sticky-bar">
+                    <span class="sb-name">${pkg.name}</span>
+                    <div class="sb-right">
+                        <span class="sb-tag">${pkg.category}</span>
+                        <span class="sb-price">${pkg.price} <small>/ person</small></span>
+                        <a href="booking.html" class="nav-cta" style="font-size:10px;padding:8px 18px">Book Now</a>
                     </div>
                 </div>
 
@@ -1531,7 +1610,7 @@
 
                         <div class="guide-card">
                             <div class="guide-card-top">
-                                <div class="guide-avatar" style="background-image:url('${pkg.guide.avatar}')"></div>
+                                <div class="guide-avatar lazy-bg" data-bg="${pkg.guide.avatar}"></div>
                                 <div>
                                     <span class="guide-name">${pkg.guide.name}</span>
                                     <span class="guide-role">${pkg.guide.role}</span>
@@ -1559,6 +1638,7 @@
             `;
 
             document.getElementById('detailContent').innerHTML = content;
+            initLazyBackgrounds(document.getElementById('detailContent'));
 
             // Trigger animations
             setTimeout(() => {
