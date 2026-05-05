@@ -464,32 +464,21 @@
         .plc-footer {
             display: flex;
             align-items: center;
-            justify-content: space-between;
+            justify-content: flex-end;
             border-top: 1px solid rgba(201, 168, 76, .12);
             padding-top: 24px;
         }
 
         .plc-price-label {
-            font-size: 9px;
-            letter-spacing: .2em;
-            text-transform: uppercase;
-            color: var(--muted);
-            display: block;
-            margin-bottom: 4px;
+            display: none;
         }
 
         .plc-price {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 32px;
-            font-weight: 300;
-            color: var(--gold);
-            line-height: 1;
+            display: none;
         }
 
         .plc-price small {
-            font-size: 13px;
-            font-family: 'DM Sans', sans-serif;
-            font-weight: 300;
+            display: none;
         }
 
         .btn-view {
@@ -520,6 +509,76 @@
 
         .btn-view:hover svg {
             transform: translateX(3px);
+        }
+
+        .sdf-section {
+            max-width: 1360px;
+            margin: 64px auto 0;
+            padding: 0 var(--pad) 80px;
+        }
+
+        .sdf-card {
+            background: linear-gradient(180deg, rgba(255, 255, 255, .04), rgba(255, 255, 255, .02));
+            border: 1px solid var(--border);
+            padding: clamp(24px, 4vw, 42px);
+        }
+
+        .sdf-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(34px, 4vw, 52px);
+            color: var(--white);
+            margin-bottom: 18px;
+        }
+
+        .sdf-copy,
+        .sdf-note {
+            color: rgba(245, 240, 232, .82);
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .sdf-copy {
+            margin-bottom: 28px;
+        }
+
+        .sdf-table-wrap {
+            overflow-x: auto;
+            border: 1px solid rgba(201, 168, 76, .2);
+            margin-bottom: 24px;
+        }
+
+        .sdf-table {
+            width: 100%;
+            min-width: 760px;
+            border-collapse: collapse;
+        }
+
+        .sdf-table th,
+        .sdf-table td {
+            padding: 18px 16px;
+            border: 1px solid rgba(201, 168, 76, .18);
+            text-align: left;
+            vertical-align: middle;
+        }
+
+        .sdf-table th {
+            background: #132b4d;
+            color: var(--white);
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .sdf-table td {
+            color: rgba(245, 240, 232, .9);
+            background: rgba(255, 255, 255, .02);
+        }
+
+        .sdf-table td:first-child {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--white);
         }
 
         /* ─── DETAIL PAGE ─── */
@@ -684,15 +743,11 @@
         }
 
         .sb-price {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 26px;
-            font-weight: 300;
-            color: var(--gold);
+            display: none;
         }
 
         .sb-price small {
-            font-size: 12px;
-            font-family: 'DM Sans', sans-serif;
+            display: none;
         }
 
         .sb-right {
@@ -1095,27 +1150,15 @@
         }
 
         .sb-card-price-label {
-            font-size: 9px;
-            letter-spacing: .28em;
-            text-transform: uppercase;
-            color: var(--muted);
-            margin-bottom: 8px;
-            display: block;
+            display: none;
         }
 
         .sb-card-price {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 48px;
-            font-weight: 300;
-            color: var(--gold);
-            line-height: 1;
-            margin-bottom: 6px;
+            display: none;
         }
 
         .sb-card-price small {
-            font-size: 15px;
-            font-family: 'DM Sans', sans-serif;
-            font-weight: 300;
+            display: none;
         }
 
         .sb-card-per {
@@ -1219,10 +1262,7 @@
 
         /* Sidebar guide card */
         .guide-card {
-            background: rgba(255, 255, 255, .025);
-            border: 1px solid rgba(201, 168, 76, .12);
-            padding: 32px;
-            margin-top: 20px;
+            display: none;
         }
 
         .guide-card-top {
@@ -1373,18 +1413,11 @@
         }
 
         .op-price {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 26px;
-            font-weight: 300;
-            color: var(--gold);
-            display: block;
-            margin-bottom: 16px;
+            display: none;
         }
 
         .op-price small {
-            font-size: 12px;
-            font-family: 'DM Sans', sans-serif;
-            font-weight: 300;
+            display: none;
         }
 
         .op-btn {
@@ -1528,6 +1561,41 @@
                 grid-template-columns: 1fr;
             }
 
+            nav {
+                padding: 16px 20px;
+                gap: 10px;
+            }
+
+            .nav-back,
+            .nav-cta,
+            .service-pill,
+            .filter-btn,
+            .btn-view,
+            .btn-book,
+            .btn-inquiry,
+            .op-btn {
+                font-size: 9px;
+                letter-spacing: .1em;
+                line-height: 1.35;
+                white-space: normal;
+                text-align: center;
+            }
+
+            .nav-back {
+                gap: 6px;
+            }
+
+            .nav-cta,
+            .service-pill,
+            .filter-btn,
+            .btn-view,
+            .btn-book,
+            .btn-inquiry,
+            .op-btn {
+                padding-left: 14px;
+                padding-right: 14px;
+            }
+
             .highlights-strip {
                 grid-template-columns: 1fr;
             }
@@ -1591,7 +1659,6 @@
         <span class="sb-name" id="sbName"></span>
         <div class="sb-right">
             <span class="sb-tag" id="sbTag"></span>
-            <span class="sb-price" id="sbPrice"></span>
             <a href="booking.html" class="nav-cta"
                 style="font-size:10px;padding:8px 18px">Book Now</a>
         </div>
@@ -1756,6 +1823,46 @@
             </div>
 
         </div><!-- /grid -->
+
+        <section class="sdf-section">
+            <div class="sdf-card rev">
+                <h2 class="sdf-title">4.1 — The Sustainable Development Fee (SDF)</h2>
+                <p class="sdf-copy">The SDF is a per-person, per-night levy paid in advance to the Royal Government of Bhutan. It is non-negotiable, non-discounted by any operator, and goes directly to the national exchequer, not to us. It funds free healthcare, free education, environmental conservation, and infrastructure.</p>
+                <div class="sdf-table-wrap">
+                    <table class="sdf-table">
+                        <thead>
+                            <tr>
+                                <th>Segment</th>
+                                <th>Adult SDF/night</th>
+                                <th>Child 6–12</th>
+                                <th>Child under 6</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Western USD-paying (all nationalities except India, Bangladesh, Maldives)</td>
+                                <td>USD 100</td>
+                                <td>USD 50 (50% off)</td>
+                                <td>Exempt</td>
+                            </tr>
+                            <tr>
+                                <td>Indian nationals</td>
+                                <td>INR 1,200</td>
+                                <td>INR 600 (50% off)</td>
+                                <td>Exempt</td>
+                            </tr>
+                            <tr>
+                                <td>Bangladeshi nationals</td>
+                                <td>USD 15</td>
+                                <td>50% off</td>
+                                <td>Exempt</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="sdf-note">Two critical footnotes. First, the USD 100 rate is a 50% discount on the headline USD 200 structure, in effect only until 31 August 2027. Second, a 24-hour SDF waiver applies to tourists visiting the border towns of Phuentsholing, Samtse, Gelephu, and Samdrup Jongkhar, useful in rare cases (day trips), but not relevant for genuine multi-night visitors.</p>
+            </div>
+        </section>
     </div><!-- /listing -->
 
 
@@ -3354,7 +3461,6 @@
             currentDetail = id;
             const m = pkgMeta[id];
             document.getElementById('sbName').textContent = m.name;
-            document.getElementById('sbPrice').textContent = m.price;
             document.getElementById('sbTag').textContent = m.tag;
             stickyBar.classList.remove('show');
             window.scrollTo({ top: 0, behavior: 'instant' });

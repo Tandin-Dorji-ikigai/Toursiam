@@ -298,13 +298,10 @@
         }
 
         .sb-price {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 26px;
-            font-weight: 300;
-            color: var(--gold);
+            display: none;
         }
 
-        .sb-price small { font-size: 12px; font-family: 'DM Sans', sans-serif; }
+        .sb-price small { display: none; }
 
         .sb-right {
             display: flex;
@@ -692,27 +689,15 @@
         }
 
         .sb-card-price-label {
-            font-size: 9px;
-            letter-spacing: .28em;
-            text-transform: uppercase;
-            color: var(--muted);
-            margin-bottom: 8px;
-            display: block;
+            display: none;
         }
 
         .sb-card-price {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 48px;
-            font-weight: 300;
-            color: var(--gold);
-            line-height: 1;
-            margin-bottom: 6px;
+            display: none;
         }
 
         .sb-card-price small {
-            font-size: 15px;
-            font-family: 'DM Sans', sans-serif;
-            font-weight: 300;
+            display: none;
         }
 
         .sb-card-per {
@@ -815,6 +800,7 @@
             border: 1px solid rgba(201, 168, 76, .12);
             padding: 32px;
             margin-top: 20px;
+            display: none;
         }
 
         .guide-card-top {
@@ -957,18 +943,11 @@
         }
 
         .op-price {
-            font-family: 'Cormorant Garamond', serif;
-            font-size: 26px;
-            font-weight: 300;
-            color: var(--gold);
-            display: block;
-            margin-bottom: 16px;
+            display: none;
         }
 
         .op-price small {
-            font-size: 12px;
-            font-family: 'DM Sans', sans-serif;
-            font-weight: 300;
+            display: none;
         }
 
         .op-btn {
@@ -1056,6 +1035,35 @@
         .rev.d3 { transition-delay: .36s; }
 
         @media (max-width: 768px) {
+            nav {
+                padding: 16px 20px;
+                gap: 10px;
+            }
+
+            .nav-back,
+            .nav-cta,
+            .btn-book,
+            .btn-inquiry,
+            .op-btn {
+                font-size: 9px;
+                letter-spacing: .1em;
+                line-height: 1.35;
+                white-space: normal;
+                text-align: center;
+            }
+
+            .nav-back {
+                gap: 6px;
+            }
+
+            .nav-cta,
+            .btn-book,
+            .btn-inquiry,
+            .op-btn {
+                padding-left: 14px;
+                padding-right: 14px;
+            }
+
             .sticky-bar { display: none; }
             .op-card { grid-template-columns: 1fr; }
             .op-img { height: 180px; }
@@ -1113,8 +1121,6 @@
                 name: "The Dragon Trail",
                 category: "Adventure · Trek",
                 duration: "8 Days · 7 Nights",
-                price: "Nu 2,800",
-                pricePer: "per person",
                 image: "https://images.pexels.com/photos/12712243/pexels-photo-12712243.jpeg?_gl=1*1b353nk*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgwODIkajMkbDAkaDA.",
                 meta: [
                     { icon: "clock", label: "Duration", val: "8 Days / 7 Nights" },
@@ -1171,8 +1177,6 @@
                 name: "Kingdom in Full",
                 category: "Cultural · Luxury",
                 duration: "12 Days · 11 Nights",
-                price: "Nu 4,200",
-                pricePer: "per person",
                 image: "https://images.pexels.com/photos/34941079/pexels-photo-34941079.jpeg?_gl=1*14gl7og*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw",
                 meta: [
                     { icon: "clock", label: "Duration", val: "12 Days / 11 Nights" },
@@ -1233,8 +1237,6 @@
                 name: "Tiger's Nest Retreat",
                 category: "Wellness · Short Break",
                 duration: "5 Days · 4 Nights",
-                price: "Nu 1,600",
-                pricePer: "per person",
                 image: "https://images.pexels.com/photos/9982525/pexels-photo-9982525.jpeg?_gl=1*16fpzpl*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw",
                 meta: [
                     { icon: "clock", label: "Duration", val: "5 Days / 4 Nights" },
@@ -1288,9 +1290,9 @@
 
         // Other packages for navigation
         const otherPackages = [
-            { id: "dragon", name: "The Dragon Trail", cat: "Adventure", dur: "8 Days", price: "Nu 2,800", img: "https://images.pexels.com/photos/12712243/pexels-photo-12712243.jpeg?_gl=1*1b353nk*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgwODIkajMkbDAkaDA." },
-            { id: "kingdom", name: "Kingdom in Full", cat: "Cultural", dur: "12 Days", price: "Nu 4,200", img: "https://images.pexels.com/photos/34941079/pexels-photo-34941079.jpeg?_gl=1*14gl7og*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw" },
-            { id: "tigers", name: "Tiger's Nest Retreat", cat: "Wellness", dur: "5 Days", price: "Nu 1,600", img: "https://images.pexels.com/photos/9982525/pexels-photo-9982525.jpeg?_gl=1*16fpzpl*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw" }
+            { id: "dragon", name: "The Dragon Trail", cat: "Adventure", dur: "8 Days", img: "https://images.pexels.com/photos/12712243/pexels-photo-12712243.jpeg?_gl=1*1b353nk*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgwODIkajMkbDAkaDA." },
+            { id: "kingdom", name: "Kingdom in Full", cat: "Cultural", dur: "12 Days", img: "https://images.pexels.com/photos/34941079/pexels-photo-34941079.jpeg?_gl=1*14gl7og*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw" },
+            { id: "tigers", name: "Tiger's Nest Retreat", cat: "Wellness", dur: "5 Days", img: "https://images.pexels.com/photos/9982525/pexels-photo-9982525.jpeg?_gl=1*16fpzpl*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw" }
         ];
 
         // Get package from URL
@@ -1330,12 +1332,6 @@
                     "@type": "TravelAgency",
                     "name": "TWHT Tours",
                     "url": "https://twhttours.com/"
-                },
-                "offers": {
-                    "@type": "Offer",
-                    "priceCurrency": "BTN",
-                    "price": pkg.price.replace(/[^\d.,]/g, '').replace(',', ''),
-                    "url": pageUrl
                 }
             });
 
@@ -1456,7 +1452,6 @@
                         <span class="op-cat">${o.cat}</span>
                         <h3 class="op-name">${o.name}</h3>
                         <div class="op-dur">${o.dur}</div>
-                        <span class="op-price">${o.price} <small>/ person</small></span>
                         <button class="op-btn">
                             View Details
                             <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
@@ -1490,7 +1485,6 @@
                     <span class="sb-name">${pkg.name}</span>
                     <div class="sb-right">
                         <span class="sb-tag">${pkg.category}</span>
-                        <span class="sb-price">${pkg.price} <small>/ person</small></span>
                         <a href="booking.html" class="nav-cta" style="font-size:10px;padding:8px 18px">Book Now</a>
                     </div>
                 </div>
@@ -1560,9 +1554,7 @@
 
                     <div class="detail-sidebar">
                         <div class="sidebar-card" id="book">
-                            <span class="sb-card-price-label">From</span>
-                            <div class="sb-card-price">${pkg.price} <small>/ person</small></div>
-                            <div class="sb-card-per">${pkg.pricePer}</div>
+                            <div class="sb-card-per">Custom itinerary pricing available on enquiry</div>
 
                             <div class="sb-divider"></div>
 

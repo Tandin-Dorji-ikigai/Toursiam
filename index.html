@@ -721,17 +721,15 @@
     margin-bottom: 32px;
   }
   .pkg-footer {
-    display: flex; align-items: center; justify-content: space-between;
+    display: flex; align-items: center; justify-content: flex-end;
     border-top: 1px solid rgba(201,168,76,0.15);
     padding-top: 24px;
   }
-  .pkg-price-label { font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); }
+  .pkg-price-label { display: none; }
   .pkg-price {
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 30px; font-weight: 300; color: var(--gold);
-    line-height: 1;
+    display: none;
   }
-  .pkg-price small { font-size: 13px; font-family: 'DM Sans', sans-serif; font-weight: 300; }
+  .pkg-price small { display: none; }
   .btn-pkg {
     font-size: 10px; letter-spacing: 0.18em;
     text-transform: uppercase;
@@ -742,6 +740,56 @@
     display: inline-block;
   }
   .btn-pkg:hover { background: var(--gold); color: var(--dark); }
+  #sdf {
+    padding: var(--section-pad) 0;
+    background: var(--charcoal);
+  }
+  .sdf-card {
+    background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+    border: 1px solid rgba(201,168,76,0.15);
+    padding: clamp(24px, 4vw, 42px);
+  }
+  .sdf-copy,
+  .sdf-note {
+    color: rgba(245,240,232,0.82);
+    font-size: 15px;
+    line-height: 1.8;
+  }
+  .sdf-copy { margin: 22px 0 28px; }
+  .sdf-table-wrap {
+    overflow-x: auto;
+    border: 1px solid rgba(201,168,76,0.2);
+    margin-bottom: 24px;
+  }
+  .sdf-table {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+  }
+  .sdf-table th,
+  .sdf-table td {
+    padding: 18px 16px;
+    border: 1px solid rgba(201,168,76,0.18);
+    text-align: left;
+    vertical-align: middle;
+  }
+  .sdf-table th {
+    background: #132b4d;
+    color: var(--white);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 600;
+  }
+  .sdf-table td {
+    color: rgba(245,240,232,0.9);
+    background: rgba(255,255,255,0.02);
+  }
+  .sdf-table td:first-child {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--white);
+  }
 
   /* ─── ABOUT ─── */
   #about {
@@ -1071,6 +1119,27 @@
     .why-grid { grid-template-columns: 1fr; }
     body { cursor: auto; }
     .cursor, .cursor-ring { display: none; }
+    .hero-actions,
+    .booking-actions {
+      gap: 12px;
+    }
+    .btn-primary,
+    .btn-outline,
+    .btn-pkg,
+    .btn-dark {
+      width: 100%;
+      padding: 14px 18px;
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-align: center;
+      line-height: 1.35;
+      white-space: normal;
+    }
+    .exp-arrow {
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      line-height: 1.35;
+    }
   }
 
   /* Mobile nav overlay */
@@ -1417,10 +1486,6 @@
         <h3 class="pkg-name">The Dragon Trail</h3>
         <p class="pkg-desc">A full traverse from Paro to Bumthang — monastery visits, high-altitude treks, and sacred valleys off the tourist trail.</p>
         <div class="pkg-footer">
-          <div>
-            <span class="pkg-price-label">From</span>
-            <span class="pkg-price">Nu 2,800 <small>/ person</small></span>
-          </div>
           <a href="tour-details.html?pkg=dragon" class="btn-pkg">View Details</a>
         </div>
       </div>
@@ -1435,10 +1500,6 @@
         <h3 class="pkg-name">Kingdom in Full</h3>
         <p class="pkg-desc">The definitive Bhutan experience — Paro, Thimphu, Punakha, and Bumthang with exclusive monastery access and private cultural immersions.</p>
         <div class="pkg-footer">
-          <div>
-            <span class="pkg-price-label">From</span>
-            <span class="pkg-price">Nu 4,200 <small>/ person</small></span>
-          </div>
           <a href="tour-details.html?pkg=kingdom" class="btn-pkg">View Details</a>
         </div>
       </div>
@@ -1452,13 +1513,52 @@
         <h3 class="pkg-name">Tiger's Nest Retreat</h3>
         <p class="pkg-desc">Short but profound — Paro Valley hiking, Taktsang Monastery, forest wellness sessions, and traditional healing rituals.</p>
         <div class="pkg-footer">
-          <div>
-            <span class="pkg-price-label">From</span>
-            <span class="pkg-price">Nu 1,600 <small>/ person</small></span>
-          </div>
           <a href="tour-details.html?pkg=tigers" class="btn-pkg">View Details</a>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="sdf">
+  <div class="section-inner">
+    <div class="sdf-card reveal">
+      <span class="eyebrow">Bhutan Travel Fee</span>
+      <h2 class="section-title">4.1 — The Sustainable Development Fee <em>(SDF)</em></h2>
+      <p class="sdf-copy">The SDF is a per-person, per-night levy paid in advance to the Royal Government of Bhutan. It is non-negotiable, non-discounted by any operator, and goes directly to the national exchequer, not to us. It funds free healthcare, free education, environmental conservation, and infrastructure.</p>
+      <div class="sdf-table-wrap">
+        <table class="sdf-table">
+          <thead>
+            <tr>
+              <th>Segment</th>
+              <th>Adult SDF/night</th>
+              <th>Child 6–12</th>
+              <th>Child under 6</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Western USD-paying (all nationalities except India, Bangladesh, Maldives)</td>
+              <td>USD 100</td>
+              <td>USD 50 (50% off)</td>
+              <td>Exempt</td>
+            </tr>
+            <tr>
+              <td>Indian nationals</td>
+              <td>INR 1,200</td>
+              <td>INR 600 (50% off)</td>
+              <td>Exempt</td>
+            </tr>
+            <tr>
+              <td>Bangladeshi nationals</td>
+              <td>USD 15</td>
+              <td>50% off</td>
+              <td>Exempt</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sdf-note">Two critical footnotes. First, the USD 100 rate is a 50% discount on the headline USD 200 structure, in effect only until 31 August 2027. Second, a 24-hour SDF waiver applies to tourists visiting the border towns of Phuentsholing, Samtse, Gelephu, and Samdrup Jongkhar, useful in rare cases (day trips), but not relevant for genuine multi-night visitors.</p>
     </div>
   </div>
 </section>
