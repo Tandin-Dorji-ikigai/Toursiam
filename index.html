@@ -70,11 +70,11 @@
     background: var(--dark);
     color: var(--ivory);
     overflow-x: hidden;
-    cursor: none;
+    /* cursor: none; */
   }
 
   /* Custom cursor */
-  .cursor {
+  /* .cursor {
     position: fixed;
     width: 10px; height: 10px;
     background: var(--gold);
@@ -84,8 +84,8 @@
     transform: translate(-50%, -50%);
     transition: transform 0.1s ease;
     mix-blend-mode: difference;
-  }
-  .cursor-ring {
+  } */
+  /* .cursor-ring {
     position: fixed;
     width: 36px; height: 36px;
     border: 1px solid rgba(201,168,76,0.5);
@@ -94,8 +94,8 @@
     z-index: 9998;
     transform: translate(-50%, -50%);
     transition: all 0.15s ease;
-  }
-  .cursor-ring.expand { width: 60px; height: 60px; border-color: var(--gold); opacity: 0.6; }
+  } */
+  /* .cursor-ring.expand { width: 60px; height: 60px; border-color: var(--gold); opacity: 0.6; } */
 
   /* ─── NAVBAR ─── */
   nav {
@@ -156,12 +156,12 @@
     letter-spacing: 0.15em;
     text-transform: uppercase;
     font-family: 'DM Sans', sans-serif;
-    cursor: none;
+    /* cursor: none; */
     transition: all 0.3s;
     text-decoration: none;
   }
   .nav-cta:hover { background: var(--gold); color: var(--dark); }
-  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: none; }
+  .hamburger { display: none; flex-direction: column; gap: 5px; /* cursor: none; */ }
   .hamburger span { width: 26px; height: 1px; background: var(--ivory); transition: all 0.3s; }
   .lazy-bg { background-image: none; background-color: rgba(255,255,255,0.03); }
 
@@ -943,7 +943,7 @@
     width: 6px; height: 6px;
     border-radius: 50%;
     background: rgba(201,168,76,0.25);
-    cursor: none; transition: all 0.3s;
+    /* cursor: none; */ transition: all 0.3s;
     border: none;
   }
   .testi-dot.active { background: var(--gold); width: 28px; border-radius: 3px; }
@@ -957,7 +957,7 @@
     background: transparent;
     color: var(--gold);
     font-size: 18px;
-    cursor: none;
+    /* cursor: none; */
     transition: all 0.3s;
     display: flex; align-items: center; justify-content: center;
   }
@@ -1165,15 +1165,15 @@
     position: absolute; top: 28px; right: 28px;
     background: none; border: none;
     color: var(--ivory); font-size: 28px;
-    cursor: none;
+    /* cursor: none; */
   }
 </style>
 </head>
 <body>
 
 <!-- Cursor -->
-<div class="cursor" id="cursor"></div>
-<div class="cursor-ring" id="cursorRing"></div>
+<!-- <div class="cursor" id="cursor"></div> -->
+<!-- <div class="cursor-ring" id="cursorRing"></div> -->
 
 <!-- Mobile Nav Overlay -->
 <div class="mobile-nav" id="mobileNav">
@@ -1792,7 +1792,7 @@
 
   initLazyBackgrounds();
 
-  // Custom cursor
+  /* // Custom cursor
   const cursor = document.getElementById('cursor');
   const cursorRing = document.getElementById('cursorRing');
   let mx = 0, my = 0, rx = 0, ry = 0;
@@ -1808,7 +1808,7 @@
   document.querySelectorAll('a, button, [class*="card"], [class*="btn"]').forEach(el => {
     el.addEventListener('mouseenter', () => cursorRing && cursorRing.classList.add('expand'));
     el.addEventListener('mouseleave', () => cursorRing && cursorRing.classList.remove('expand'));
-  });
+  }); */
 
   // Sticky navbar
   const navbar = document.getElementById('navbar');

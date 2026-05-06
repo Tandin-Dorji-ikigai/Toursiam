@@ -58,10 +58,10 @@
             background: var(--dark);
             color: var(--ivory);
             overflow-x: hidden;
-            cursor: none;
+            /* cursor: none; */
         }
 
-        .cursor {
+        /* .cursor {
             position: fixed;
             width: 9px; height: 9px;
             background: var(--gold);
@@ -71,9 +71,9 @@
             transform: translate(-50%, -50%);
             mix-blend-mode: difference;
             transition: transform .08s;
-        }
+        } */
 
-        .cursor-ring {
+        /* .cursor-ring {
             position: fixed;
             width: 34px; height: 34px;
             border: 1px solid rgba(201, 168, 76, .45);
@@ -82,9 +82,9 @@
             z-index: 9998;
             transform: translate(-50%, -50%);
             transition: all .14s ease;
-        }
+        } */
 
-        .cursor-ring.hov { width: 56px; height: 56px; border-color: var(--gold); opacity: .55; }
+        /* .cursor-ring.hov { width: 56px; height: 56px; border-color: var(--gold); opacity: .55; } */
 
         nav {
             position: fixed;
@@ -534,8 +534,8 @@
     </style>
 </head>
 <body>
-    <div class="cursor" id="cur"></div>
-    <div class="cursor-ring" id="curR"></div>
+    <!-- <div class="cursor" id="cur"></div> -->
+    <!-- <div class="cursor-ring" id="curR"></div> -->
 
     <nav>
         <a href="index.html" class="nav-logo">TWHT <span>Tours</span></a>
@@ -731,7 +731,7 @@
 
         initLazyBackgrounds();
 
-        const cur = document.getElementById('cur');
+        /* const cur = document.getElementById('cur');
         const curR = document.getElementById('curR');
 
         window.addEventListener('mousemove', (e) => {
@@ -744,7 +744,7 @@
         document.querySelectorAll('a, button').forEach((el) => {
             el.addEventListener('mouseenter', () => curR.classList.add('hov'));
             el.addEventListener('mouseleave', () => curR.classList.remove('hov'));
-        });
+        }); */
     </script>
 </body>
 </html>

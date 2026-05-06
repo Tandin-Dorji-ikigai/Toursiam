@@ -59,11 +59,11 @@
             background: var(--dark);
             color: var(--ivory);
             overflow-x: hidden;
-            cursor: none;
+            /* cursor: none; */
         }
 
         /* ─── CURSOR ─── */
-        .cursor {
+        /* .cursor {
             position: fixed;
             width: 9px; height: 9px;
             background: var(--gold);
@@ -73,9 +73,9 @@
             transform: translate(-50%, -50%);
             mix-blend-mode: difference;
             transition: transform .08s;
-        }
+        } */
 
-        .cursor-ring {
+        /* .cursor-ring {
             position: fixed;
             width: 34px; height: 34px;
             border: 1px solid rgba(201, 168, 76, .45);
@@ -84,9 +84,9 @@
             z-index: 9998;
             transform: translate(-50%, -50%);
             transition: all .14s ease;
-        }
+        } */
 
-        .cursor-ring.hov { width: 56px; height: 56px; border-color: var(--gold); opacity: .55; }
+        /* .cursor-ring.hov { width: 56px; height: 56px; border-color: var(--gold); opacity: .55; } */
 
         @media (pointer: coarse) {
             body { cursor: auto; }
@@ -129,7 +129,7 @@
             text-transform: uppercase;
             color: var(--muted);
             text-decoration: none;
-            cursor: none;
+            /* cursor: none; */
             transition: color .3s;
         }
 
@@ -149,7 +149,7 @@
             font-family: 'DM Sans', sans-serif;
             font-weight: 500;
             text-decoration: none;
-            cursor: none;
+            /* cursor: none; */
             transition: all .3s;
         }
 
@@ -746,7 +746,7 @@
             font-family: 'DM Sans', sans-serif;
             font-weight: 500;
             text-decoration: none;
-            cursor: none;
+            /* cursor: none; */
             transition: all .3s;
             margin-bottom: 12px;
         }
@@ -769,7 +769,7 @@
             font-family: 'DM Sans', sans-serif;
             font-weight: 400;
             text-decoration: none;
-            cursor: none;
+            /* cursor: none; */
             border: 1px solid rgba(245, 240, 232, .2);
             transition: all .3s;
         }
@@ -898,7 +898,7 @@
             display: grid;
             grid-template-columns: 200px 1fr;
             transition: border-color .4s;
-            cursor: none;
+            /* cursor: none; */
             overflow: hidden;
             text-decoration: none;
         }
@@ -961,7 +961,7 @@
             background: none;
             border: none;
             font-family: 'DM Sans', sans-serif;
-            cursor: none;
+            /* cursor: none; */
             transition: gap .3s;
         }
 
@@ -992,7 +992,7 @@
             font-weight: 400;
             color: var(--ivory);
             font-family: 'DM Sans', sans-serif;
-            cursor: none;
+            /* cursor: none; */
             transition: background .3s;
         }
 
@@ -1072,8 +1072,8 @@
 </head>
 <body>
 
-    <div class="cursor" id="cur"></div>
-    <div class="cursor-ring" id="curR"></div>
+    <!-- <div class="cursor" id="cur"></div> -->
+    <!-- <div class="cursor-ring" id="curR"></div> -->
 
     <!-- NAV -->
     <nav>
@@ -1649,7 +1649,7 @@
             }
         }
 
-        // Cursor
+        /* // Cursor
         const cur = document.getElementById('cur');
         const curR = document.getElementById('curR');
 
@@ -1663,7 +1663,7 @@
         document.querySelectorAll('a, button, .faq-q').forEach(el => {
             el.addEventListener('mouseenter', () => curR.classList.add('hov'));
             el.addEventListener('mouseleave', () => curR.classList.remove('hov'));
-        });
+        }); */
 
         // Initialize
         renderDetail(getPackageId());
