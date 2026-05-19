@@ -62,7 +62,7 @@
             /* cursor: none; */
         }
 
-        /* ─── CURSOR ─── */
+        /* --- CURSOR --- */
         /* .cursor {
             position: fixed;
             width: 9px; height: 9px;
@@ -93,7 +93,7 @@
             .cursor, .cursor-ring { display: none; }
         }
 
-        /* ─── NAV ─── */
+        /* --- NAV --- */
         nav {
             position: fixed;
             top: 0; left: 0; right: 0;
@@ -157,7 +157,7 @@
         .lazy-bg { background-image: none; background-color: rgba(255,255,255,.03); }
 
 
-        /* ─── HERO ─── */
+        /* --- HERO --- */
         .detail-hero {
             position: relative;
             height: 92vh;
@@ -1084,14 +1084,14 @@
             </svg>
             All Packages
         </a>
-        <a href="booking.html" class="nav-cta">Book Now</a>
+        <a href="booking.html" class="nav-cta">Plan Your Trip</a>
     </nav>
 
 
     <!-- Sticky bar -->
 
 
-    <!-- ════════════ DETAIL CONTENT ════════════ -->
+    <!-- ------------ DETAIL CONTENT ------------ -->
     <div id="detailContent"></div>
 
     <script>
@@ -1119,19 +1119,19 @@
         const packages = {
             dragon: {
                 name: "The Dragon Trail",
-                category: "Adventure · Trek",
-                duration: "8 Days · 7 Nights",
-                image: "https://images.pexels.com/photos/12712243/pexels-photo-12712243.jpeg?_gl=1*1b353nk*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgwODIkajMkbDAkaDA.",
+                category: "Adventure - Trek",
+                duration: "8 Days - 7 Nights",
+image: "https://images.pexels.com/photos/12712243/pexels-photo-12712243.jpeg?_gl=1*1b353nk*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgwODIkajMkbDAkaDA.",
                 meta: [
                     { icon: "clock", label: "Duration", val: "8 Days / 7 Nights" },
                     { icon: "mountain", label: "Difficulty", val: "Moderate" },
                     { icon: "users", label: "Group Size", val: "2-12 People" },
                     { icon: "calendar", label: "Best Season", val: "Mar-May, Sep-Nov" }
                 ],
-                description: "A full traverse from Paro to Bumthang — monastery visits, high-altitude treks, and sacred valleys off the tourist trail. This journey takes you through the heart of Bhutan, from the iconic Tiger's Nest Monastery to the spiritual heartland of Bumthang.",
+                description: "A full traverse from Paro to Bumthang - monastery visits, high-altitude treks, and sacred valleys off the tourist trail. This journey takes you through the heart of Bhutan, from the iconic Tiger's Nest Monastery to the spiritual heartland of Bumthang.",
                 highlights: [
                     { title: "Tiger's Nest Monastery", desc: "Hike to Bhutan's most sacred site at sunrise" },
-                    { title: "Dochula Pass", desc: "360° Himalayan panorama at 3,100m elevation" },
+                    { title: "Dochula Pass", desc: "360-degree Himalayan panorama at 3,100m elevation" },
                     { title: "Bumthang Valley", desc: "Explore the spiritual cradle of Bhutan" },
                     { title: "Private Guide", desc: "Certified mountain guide throughout" }
                 ],
@@ -1139,7 +1139,7 @@
                     { day: 1, title: "Arrival in Paro", desc: "Arrive in Paro via Druk Air. Afternoon city tour including Ta Dzong and Rinpung Dzong. Welcome dinner with cultural performance.", tags: ["Arrival", "City Tour"] },
                     { day: 2, title: "Tiger's Nest Hike", desc: "Full day hike to Taktsang Monastery (Tiger's Nest). The iconic cliff-side monastery sits 900m above the valley floor. Picnic lunch at the monastery tea house.", tags: ["Trek", "Culture"] },
                     { day: 3, title: "Thimphu Exploration", desc: "Drive to Thimphu (1.5 hours). Visit the Giant Buddha Dordenma, Tashichho Dzong, and the vibrant weekend market.", tags: ["City", "Culture"] },
-                    { day: 4, title: "To Punakha", desc: "Scenic drive over Dochu La (3,100m) with 108 memorial chortens. Afternoon at Punakha Dzong — the winter residence of the Je Khenpo.", tags: ["Scenic Drive", "Dzong"] },
+                    { day: 4, title: "To Punakha", desc: "Scenic drive over Dochu La (3,100m) with 108 memorial chortens. Afternoon at Punakha Dzong - the winter residence of the Je Khenpo.", tags: ["Scenic Drive", "Dzong"] },
                     { day: 5, title: "Punakha Valley", desc: "Explore the fertile Punakha valley. Visit Chime Lhakhang (the Temple of Fertility) and hike to the secluded Khamsum Yulley Namgyal Chorten.", tags: ["Trek", "Culture"] },
                     { day: 6, title: "To Bumthang", desc: "Long but spectacular drive to Bumthang (6-7 hours). Cross the Pele La pass (3,300m) into the spiritual heartland of Bhutan.", tags: ["Scenic Drive", "Mountain"] },
                     { day: 7, title: "Bumthang Exploration", desc: "Visit Jambay Lhakhang, Kurje Lhakhang, and Tamshing Monastery. Afternoon hike to the sacred Mebartsho (Burning Lake).", tags: ["Culture", "Trek"] },
@@ -1155,15 +1155,15 @@
                     { day: "Day 8", name: "Paro", detail: "Departure" }
                 ],
                 gallery: [
-                    "https://images.pexels.com/photos/31443434/pexels-photo-31443434.jpeg?_gl=1*zbgdml*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDg0MTMkajU0JGwwJGgw",
-                    "https://images.pexels.com/photos/35340603/pexels-photo-35340603.jpeg?_gl=1*1xj76ep*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
-                    "https://images.pexels.com/photos/15319433/pexels-photo-15319433.jpeg?_gl=1*lbzz9s*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
-                    "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=800&q=80"
+"https://images.pexels.com/photos/31443434/pexels-photo-31443434.jpeg?_gl=1*zbgdml*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDg0MTMkajU0JGwwJGgw",
+"https://images.pexels.com/photos/35340603/pexels-photo-35340603.jpeg?_gl=1*1xj76ep*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
+"https://images.pexels.com/photos/15319433/pexels-photo-15319433.jpeg?_gl=1*lbzz9s*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
+"https://images.unsplash.com/photo-1540202404-a2f29016b523?w=800&q=80"
                 ],
                 guide: {
                     name: "Karma Dorji",
                     role: "Lead Guide",
-                    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80",
+avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80",
                     bio: "With 15 years of experience leading treks across the Himalayas, Karma brings deep knowledge of Bhutanese culture, history, and mountain routes.",
                     stats: [{ n: "15+", l: "Years" }, { n: "200+", l: "Treks" }]
                 },
@@ -1175,16 +1175,16 @@
             },
             kingdom: {
                 name: "Kingdom in Full",
-                category: "Cultural · Luxury",
-                duration: "12 Days · 11 Nights",
-                image: "https://images.pexels.com/photos/34941079/pexels-photo-34941079.jpeg?_gl=1*14gl7og*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw",
+                category: "Cultural - Luxury",
+                duration: "12 Days - 11 Nights",
+image: "https://images.pexels.com/photos/34941079/pexels-photo-34941079.jpeg?_gl=1*14gl7og*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw",
                 meta: [
                     { icon: "clock", label: "Duration", val: "12 Days / 11 Nights" },
                     { icon: "star", label: "Style", val: "Luxury Cultural" },
                     { icon: "users", label: "Group Size", val: "2-10 People" },
                     { icon: "calendar", label: "Best Season", val: "Year Round" }
                 ],
-                description: "The definitive Bhutan experience — Paro, Thimphu, Punakha, and Bumthang with exclusive monastery access and private cultural immersions. This comprehensive journey reveals the Thunder Dragon Kingdom at its most authentic.",
+                description: "The definitive Bhutan experience - Paro, Thimphu, Punakha, and Bumthang with exclusive monastery access and private cultural immersions. This comprehensive journey reveals the Thunder Dragon Kingdom at its most authentic.",
                 highlights: [
                     { title: "Private Punakha Dzong", desc: "Exclusive after-hours access to the winter palace" },
                     { title: "Monastery Stay", desc: "Overnight stay in a working monastery" },
@@ -1215,36 +1215,36 @@
                     { day: "Day 12", name: "Paro", detail: "Departure" }
                 ],
                 gallery: [
-                    "https://images.pexels.com/photos/31443434/pexels-photo-31443434.jpeg?_gl=1*zbgdml*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDg0MTMkajU0JGwwJGgw",
-                    "https://images.pexels.com/photos/35340603/pexels-photo-35340603.jpeg?_gl=1*1xj76ep*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
-                    "https://images.pexels.com/photos/15319433/pexels-photo-15319433.jpeg?_gl=1*lbzz9s*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
-                    "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=800&q=80"
+"https://images.pexels.com/photos/31443434/pexels-photo-31443434.jpeg?_gl=1*zbgdml*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDg0MTMkajU0JGwwJGgw",
+"https://images.pexels.com/photos/35340603/pexels-photo-35340603.jpeg?_gl=1*1xj76ep*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
+"https://images.pexels.com/photos/15319433/pexels-photo-15319433.jpeg?_gl=1*lbzz9s*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
+"https://images.unsplash.com/photo-1540202404-a2f29016b523?w=800&q=80"
                 ],
                 guide: {
                     name: "Sonam Yangzom",
                     role: "Cultural Specialist",
-                    avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80",
+avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80",
                     bio: "A trained historian and former museum curator, Sonam provides unparalleled insights into Bhutan's rich cultural heritage and royal traditions.",
                     stats: [{ n: "12+", l: "Years" }, { n: "150+", l: "Tours" }]
                 },
                 faq: [
                     { q: "What level of luxury can I expect?", a: "We use carefully selected 4-5 star properties that blend modern comfort with traditional Bhutanese architecture. All rooms have en-suite bathrooms." },
-                    { q: "Is the monastery stay comfortable?", a: "The monastery stay is basic but authentic — simple rooms with shared facilities. It's a unique opportunity to experience monastic life." },
+                    { q: "Is the monastery stay comfortable?", a: "The monastery stay is basic but authentic - simple rooms with shared facilities. It's a unique opportunity to experience monastic life." },
                     { q: "Can dietary requirements be accommodated?", a: "Yes, we can accommodate vegetarian, vegan, gluten-free, and other dietary requirements. Please inform us in advance." }
                 ]
             },
             tigers: {
                 name: "Tiger's Nest Retreat",
-                category: "Wellness · Short Break",
-                duration: "5 Days · 4 Nights",
-                image: "https://images.pexels.com/photos/9982525/pexels-photo-9982525.jpeg?_gl=1*16fpzpl*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw",
+                category: "Wellness - Short Break",
+                duration: "5 Days - 4 Nights",
+image: "https://images.pexels.com/photos/9982525/pexels-photo-9982525.jpeg?_gl=1*16fpzpl*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw",
                 meta: [
                     { icon: "clock", label: "Duration", val: "5 Days / 4 Nights" },
                     { icon: "heart", label: "Focus", val: "Wellness & Healing" },
                     { icon: "users", label: "Group Size", val: "2-8 People" },
                     { icon: "calendar", label: "Best Season", val: "Year Round" }
                 ],
-                description: "Short but profound — Paro Valley hiking, Taktsang Monastery, forest wellness sessions, and traditional healing rituals. This curated wellness journey combines ancient Bhutanese healing traditions with modern mindfulness practices.",
+                description: "Short but profound - Paro Valley hiking, Taktsang Monastery, forest wellness sessions, and traditional healing rituals. This curated wellness journey combines ancient Bhutanese healing traditions with modern mindfulness practices.",
                 highlights: [
                     { title: "Sunrise Meditation", desc: "Meditation session at Taktsang at sunrise" },
                     { title: "Hot Stone Bath", desc: "Traditional Bhutanese healing bath" },
@@ -1268,15 +1268,15 @@
                     { day: "Day 5", name: "Departure", detail: "Morning practice" }
                 ],
                  gallery: [
-                    "https://images.pexels.com/photos/31443434/pexels-photo-31443434.jpeg?_gl=1*zbgdml*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDg0MTMkajU0JGwwJGgw",
-                    "https://images.pexels.com/photos/35340603/pexels-photo-35340603.jpeg?_gl=1*1xj76ep*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
-                    "https://images.pexels.com/photos/15319433/pexels-photo-15319433.jpeg?_gl=1*lbzz9s*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
-                    "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=800&q=80"
+"https://images.pexels.com/photos/31443434/pexels-photo-31443434.jpeg?_gl=1*zbgdml*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDg0MTMkajU0JGwwJGgw",
+"https://images.pexels.com/photos/35340603/pexels-photo-35340603.jpeg?_gl=1*1xj76ep*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
+"https://images.pexels.com/photos/15319433/pexels-photo-15319433.jpeg?_gl=1*lbzz9s*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDk2MDgkajYwJGwwJGgw",
+"https://images.unsplash.com/photo-1540202404-a2f29016b523?w=800&q=80"
                 ],
                 guide: {
                     name: "Dr. Karma",
                     role: "Wellness Practitioner",
-                    avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&q=80",
+avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&q=80",
                     bio: "Trained in both traditional Bhutanese medicine and modern wellness practices, Dr. Karma creates personalized healing experiences for each guest.",
                     stats: [{ n: "20+", l: "Years" }, { n: "500+", l: "Guests" }]
                 },
@@ -1290,9 +1290,9 @@
 
         // Other packages for navigation
         const otherPackages = [
-            { id: "dragon", name: "The Dragon Trail", cat: "Adventure", dur: "8 Days", img: "https://images.pexels.com/photos/12712243/pexels-photo-12712243.jpeg?_gl=1*1b353nk*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgwODIkajMkbDAkaDA." },
-            { id: "kingdom", name: "Kingdom in Full", cat: "Cultural", dur: "12 Days", img: "https://images.pexels.com/photos/34941079/pexels-photo-34941079.jpeg?_gl=1*14gl7og*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw" },
-            { id: "tigers", name: "Tiger's Nest Retreat", cat: "Wellness", dur: "5 Days", img: "https://images.pexels.com/photos/9982525/pexels-photo-9982525.jpeg?_gl=1*16fpzpl*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw" }
+{ id: "dragon", name: "The Dragon Trail", cat: "Adventure", dur: "8 Days", img: "https://images.pexels.com/photos/12712243/pexels-photo-12712243.jpeg?_gl=1*1b353nk*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgwODIkajMkbDAkaDA." },
+{ id: "kingdom", name: "Kingdom in Full", cat: "Cultural", dur: "12 Days", img: "https://images.pexels.com/photos/34941079/pexels-photo-34941079.jpeg?_gl=1*14gl7og*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw" },
+{ id: "tigers", name: "Tiger's Nest Retreat", cat: "Wellness", dur: "5 Days", img: "https://images.pexels.com/photos/9982525/pexels-photo-9982525.jpeg?_gl=1*16fpzpl*_ga*MjA0MDY5MDg5MS4xNzYzNTM4MjM3*_ga_8JE65Q40S6*czE3NzczNDYyNjckbzQkZzEkdDE3NzczNDgxMjgkajYwJGwwJGgw" }
         ];
 
         // Get package from URL
@@ -1470,7 +1470,7 @@
                     <div class="detail-hero-content">
                         <div class="detail-breadcrumb">
                             <a href="tour-packages.html">Packages</a>
-                            <span class="sep">›</span>
+                            <span class="sep">></span>
                             <span class="current">${pkg.name}</span>
                         </div>
                         <div class="detail-category">${pkg.category}</div>
@@ -1485,7 +1485,7 @@
                     <span class="sb-name">${pkg.name}</span>
                     <div class="sb-right">
                         <span class="sb-tag">${pkg.category}</span>
-                        <a href="booking.html" class="nav-cta" style="font-size:10px;padding:8px 18px">Book Now</a>
+                        <a href="booking.html" class="nav-cta" style="font-size:10px;padding:8px 18px">Plan Your Trip</a>
                     </div>
                 </div>
 
@@ -1564,7 +1564,7 @@
                             </div>
                             <div class="sb-detail-row">
                                 <span class="sb-dr-label">Style</span>
-                                <span class="sb-dr-val">${pkg.category.split('·')[0].trim()}</span>
+                                <span class="sb-dr-val">${pkg.category.split('-')[0].trim()}</span>
                             </div>
                             <div class="sb-detail-row">
                                 <span class="sb-dr-label">Group Size</span>
@@ -1573,7 +1573,7 @@
 
                             <div class="sb-divider"></div>
 
-                            <a href="booking.html" class="btn-book">Book This Trip</a>
+                            <a href="booking.html" class="btn-book">Plan This Trip</a>
                             <a href="booking.html" class="btn-inquiry">Send Inquiry</a>
 
                             <div class="sb-trust">
@@ -1670,3 +1670,4 @@
     </script>
 </body>
 </html>
+

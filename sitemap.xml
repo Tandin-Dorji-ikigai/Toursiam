@@ -7,13 +7,13 @@
     <loc>https://twhttours.com/tour-packages.html</loc>
   </url>
   <url>
-    <loc>https://twhttours.com/tour-details.html?pkg=dragon</loc>
+    <loc>https://twhttours.com/dragon-trail.html</loc>
   </url>
   <url>
-    <loc>https://twhttours.com/tour-details.html?pkg=kingdom</loc>
+    <loc>https://twhttours.com/kingdom-in-full.html</loc>
   </url>
   <url>
-    <loc>https://twhttours.com/tour-details.html?pkg=tigers</loc>
+    <loc>https://twhttours.com/tigers-nest-retreat.html</loc>
   </url>
   <url>
     <loc>https://twhttours.com/homestays.html</loc>
@@ -23,5 +23,17 @@
   </url>
   <url>
     <loc>https://twhttours.com/booking.html</loc>
+  </url>
+  <url>
+    <loc>https://twhttours.com/travel-info.html</loc>
+  </url>
+  <url>
+    <loc>https://twhttours.com/privacy-policy.html</loc>
+  </url>
+  <url>
+    <loc>https://twhttours.com/terms-of-service.html</loc>
+  </url>
+  <url>
+    <loc>https://twhttours.com/cookie-policy.html</loc>
   </url>
 </urlset>
